@@ -17,3 +17,15 @@ Support Vector Machine (SVM)
 k-Nearest Neighbors (KNN)
 
 The project also includes data visualization using graphs and charts to understand feature correlations and data distribution. Performance evaluation metrics such as accuracy, precision, recall, F1-score, and confusion matrix are used to validate the effectiveness of the models.
+
+# Key Features
+
+Data cleaning and preprocessing
+
+Feature engineering and normalization
+
+Model training and evaluation
+
+Quality prediction based on chemical properties
+
+Visualization of results and insights
